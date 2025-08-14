@@ -6,11 +6,17 @@
 
 ```bash
 git clone https://github.com/airakibul/Medical-ChatBot.git
-
 ```
 2. Open "Backbancher_Assaingment.ipynb" file with google coolab
 3. Select runtime T4 GPU to run the cells faster(Optional).
 4. Run all
+
+
+### Google colab link
+
+```bash
+https://colab.research.google.com/github/airakibul/Backbencher-Assignment/blob/main/Backbancher_Assaingment.ipynb
+```
 
 ## Overview
 
